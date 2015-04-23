@@ -1,4 +1,4 @@
-http://www.cmpe.boun.edu.tr/sites/default/files/styles/medium/public/featured/294842_2419689528189_1121618296_n.jpg?itok=RYpRJbMB
+[http://www.cmpe.boun.edu.tr/sites/default/files/styles/medium/public/featured/294842_2419689528189_1121618296_n.jpg?itok=RYpRJbMB]
 
 ## Mustafa Tuğrul Özşahin ##
 
