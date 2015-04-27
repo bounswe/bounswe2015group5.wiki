@@ -40,6 +40,7 @@ This application will have an android based web client as well as web client. In
   * [Class Diagram](ClassDiagram)
   * [Sequence Diagrams](SequenceDiagrams)
   * [Test Cases](TestCases)
+  * [Project Plan (Project Libre File)](https://www.dropbox.com/sh/wltevlf2fiiw8ag/AAB7ZPELgBAaMhqexQjDL4x_a/XploreProjectPlan6.pod?dl=1)
 
 ## Research Topics ##
   * [Semantic Tagging and Searching](SemanticTaggingSearching)
