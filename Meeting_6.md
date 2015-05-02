@@ -1,4 +1,4 @@
-_This is the report of seventh meeting_
+_This is the report of sixth meeting_
 
   * **Date:**     18/03/15
   * **Location:** ETA A4
