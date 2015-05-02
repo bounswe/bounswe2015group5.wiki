@@ -55,6 +55,7 @@ This application will have an android based web client as well as web client. In
   * [Meeting 5 on 13.03.15](Meeting_5)
   * [Meeting 6 on 20.03.15](Meeting_6)
   * [Meeting 7 on 27.04.15](Meeting_7)
+  * [Meeting 8 on 27.04.15](Meeting_8)
 
 ## Customer Meeting Notes ##
   * [Customer Meeting #1 on 04/03/15](CustomerMeeting_1)
