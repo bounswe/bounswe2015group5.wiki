@@ -48,12 +48,13 @@ This application will have an android based web client as well as web client. In
   * [Android Application Development](AndroidApplicationDevlopment)
 
 ## Meeting Notes ##
-  * [Meeting\_1 on 16.02.15](Meeting_1)
-  * [Meeting\_2 on 20.02.15](Meeting_2)
-  * [Meeting\_3 on 03.03.15](Meeting_3)
-  * [Meeting\_4 on 06.03.15](Meeting_4)
-  * [Meeting\_5 on 13.03.15](Meeting_5)
-  * [Meeting\_6 -20.03.15](Meeting_6)
+  * [Meeting 1 on 16.02.15](Meeting_1)
+  * [Meeting 2 on 20.02.15](Meeting_2)
+  * [Meeting 3 on 03.03.15](Meeting_3)
+  * [Meeting 4 on 06.03.15](Meeting_4)
+  * [Meeting 5 on 13.03.15](Meeting_5)
+  * [Meeting 6 on 20.03.15](Meeting_6)
+  * [Meeting 7 on 27.04.15](Meeting 7)
 
 ## Customer Meeting Notes ##
   * [Customer Meeting #1 on 04/03/15](CustomerMeeting_1)
