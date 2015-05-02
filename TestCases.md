@@ -285,8 +285,9 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 **Dependencies:** _N/A_
 
 **Steps:**
-| **Step** | **Test Steps** | **Test Data** | **Expected Result** |  **Actual Result** | **Status (Pass/Fail)** | **Notes** |
-|:---------|:---------------|:--------------|:--------------------|:-------------------|:-----------------------|:----------|
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
 | 1 | Navigate to the page of the case on which the contribution that will be commented sits. | URL | The contribution that will be commented is visible. | _N/A_ | _N/A_ |  |
 | 2 | Click on the comment button just below the contribution text. |  | Comment button will disappear, a multilined text box will appear instead just below the contribution. | _N/A_ | _N/A_ |  |
 | 3 | Write the comment, and click on the send button. | 'Great contribution if you can support it with an evidence' | Indented comment will be visible under the contribution. | _N/A_ | _N/A_ |  |
