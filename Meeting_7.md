@@ -1,4 +1,4 @@
-_This is the report of sixth meeting_
+_This is the report of seventh meeting_
 
   * **Date:**     20/03/15
   * **Location:** Hangouts
