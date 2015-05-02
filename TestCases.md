@@ -250,8 +250,9 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 **Dependencies:** _N/A_
 
 **Steps:**
-| **Step** | **Test Steps** | **Test Data** | **Expected Result** |  **Actual Result** | **Status (Pass/Fail)** | **Notes** |
-|:---------|:---------------|:--------------|:--------------------|:-------------------|:-----------------------|:----------|
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
 | 1 | Navigate to the profile page of the user that will be followed | URL | Profile page of that user is visible with a follow button on it | _N/A_ | _N/A_ |  |
 | 2 | Click on the follow button |  | Contributions of the followed user will be notified to actor user. Instead of follow, an unfollow button is displayed on that user's page. | _N/A_ | _N/A_ |  |
 | 3 | Click on the unfollow button |  | Contributions of the unfollowed user won't be notified to actor user anymore | _N/A_ | _N/A_ |  |
