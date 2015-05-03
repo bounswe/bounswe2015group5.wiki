@@ -402,8 +402,9 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 **Dependencies:** _N/A_
 
 **Steps:**
-| **Step** | **Test Steps** | **Test Data** | **Expected Result** |  **Actual Result** | **Status (Pass/Fail)** | **Notes** |
-|:---------|:---------------|:--------------|:--------------------|:-------------------|:-----------------------|:----------|
+
+| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
+|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
 | 1 | Navigate to the page containing the contribution | URL | Contribution and its tags are visible | _N/A_ | _N/A_ |  |
 | 2 | Click on one of the tags of the contribution | tag = "earthquake" | A popup box containing 2 slider items (for accuracy and efficiency) appears. | _N/A_ | _N/A_ |  |
 | 3 | Arrange sliders and click on the "Submit" button | efficiency=10, accuracy=10 | A notification indicating the status of the rating action appears. | _N/A_ | _N/A_ |  |
@@ -442,6 +443,7 @@ information about a case by question type of comments.
 **Dependencies:** _N/A_
 
 **Steps:**
+
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** |  **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:-------------------|:-----------------------|:----------|
 | 1 | Navigate to the page containing the case | URL | Case and its questions section are visible | _N/A_ | _N/A_ |  |
@@ -480,6 +482,7 @@ information about a case by question type of comments.
 **Dependencies:** _N/A_
 
 **Steps:**
+
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** |  **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:-------------------|:-----------------------|:----------|
 | 1 | Navigate to the page containing the case | URL | Case and its questions section are visible | _N/A_ | _N/A_ |  |
@@ -518,6 +521,7 @@ information about a case by question type of comments.
 **Dependencies:** _N/A_
 
 **Steps:**
+
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** |  **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:-------------------|:-----------------------|:----------|
 | 1 | Navigate to the page containing the case | URL | Case and its questions section are visible | _N/A_ | _N/A_ |  |
