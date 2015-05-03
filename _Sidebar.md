@@ -13,6 +13,7 @@
   * [Sequence Diagrams](SequenceDiagrams)
   * [Test Cases](TestCases)
   * [Project Plan (Project Libre File)](https://www.dropbox.com/sh/wltevlf2fiiw8ag/AAB7ZPELgBAaMhqexQjDL4x_a/XploreProjectPlan6.pod?dl=1)
+  * [RAM (Google Sheets)](https://docs.google.com/spreadsheets/d/1ofm8RRBomgB_wxKT5qXeEejzWAvvk2wuxwGHu2ZJsu4/edit?usp=sharing)
 
 **Research Topics**
   * [Semantic Tagging and Searching](SemanticTaggingSearching)
