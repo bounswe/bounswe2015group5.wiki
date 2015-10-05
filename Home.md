@@ -72,6 +72,7 @@ This application will have an android based web client as well as web client. In
   * [Hakan Şahin](HakanSahin)
   * [Mehmet Burak Kurutmaz](MehmetBurakKurutmaz)
   * [Melih Demirören](MelihDemiroren)
+  * [Mert Oğuz](MertOguz)
   * [Murat Akif Dumlu](MuratAkifDumlu)
   * [Murat Can Karacabey](MuratCanKaracabey)
   * [Mustafa Tuğrul Özşahin](MustafaTugrulOzsahin)
