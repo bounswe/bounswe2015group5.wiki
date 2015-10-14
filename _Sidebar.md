@@ -23,6 +23,11 @@
   * [Android Application Development](AndroidApplicationDevlopment)
 
 **Meeting Notes**
+
+*CMPE 451 Meetings*
+  * [14.10.2015](Meeting_14102015)
+
+*CMPE 352 Meetings*
   * [Meeting 1 on 16.02.15](Meeting_1)
   * [Meeting 2 on 20.02.15](Meeting_2)
   * [Meeting 3 on 03.03.15](Meeting_3)
