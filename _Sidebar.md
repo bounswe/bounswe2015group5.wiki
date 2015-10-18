@@ -26,6 +26,7 @@
 
 *CMPE 451 Meetings*
   * [14.10.2015](Meeting_14102015)
+  * [13.10.2015](Meeting_13102015)
   * [12.10.2015](Meeting_12102015)
 
 *CMPE 352 Meetings*
