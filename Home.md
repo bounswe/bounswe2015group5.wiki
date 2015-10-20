@@ -40,7 +40,7 @@ This application will have an android based web client as well as web client. In
   * [Class Diagram](ClassDiagram)
   * [Sequence Diagrams](SequenceDiagrams)
   * [Test Cases](TestCases)
-  * [Project Plan (Project Libre File)](https://www.dropbox.com/sh/wltevlf2fiiw8ag/AAB7ZPELgBAaMhqexQjDL4x_a/XploreProjectPlan6.pod?dl=1)
+  * [Project Plan (Project Libre File)](https://github.com/bounswe/bounswe2015group5/blob/master/XploreV2.pod?raw=true)
   * [RAM (Google Sheets)](https://docs.google.com/spreadsheets/d/1ofm8RRBomgB_wxKT5qXeEejzWAvvk2wuxwGHu2ZJsu4/edit?usp=sharing)
   * [Doxygen generated HTML documentation (zipped Folder)](https://drive.google.com/file/d/0B_mJlpVNDgVjNERDME4xeDd3eW8/view?usp=sharing)
   * [Activity Diagram](http://i.imgur.com/O8lkOUC.png)
