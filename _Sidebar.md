@@ -1,60 +1,111 @@
-**Project Implementation**
-  * [Theoretical design of the user table](Theoretical-design-of-the-user-table)
-**Project Documentation**
-  * [User Stories](UserStories)
-  * [Domain Analysis](DomainAnalysis)
-  * **Requirements**
-    * [Requirements - Version 1.0](Requirements)
-    * [Requirements - Version 1.1](Requirements_1_1)
-  * [Scenarios](Scenarios)
-  * [Use Cases](UseCases)
-  * **Mockups**
-    * [Mockup for Mobile](MockupforMobile)
-    * [Mockup for Web](MockupforWeb)
-  * [Class Diagram](ClassDiagram)
-  * [Sequence Diagrams](SequenceDiagrams)
-  * [Test Cases](TestCases)
-  * [Project Plan (Project Libre File)](https://www.dropbox.com/sh/wltevlf2fiiw8ag/AAB7ZPELgBAaMhqexQjDL4x_a/XploreProjectPlan6.pod?dl=1)
-  * [RAM (Google Sheets)](https://docs.google.com/spreadsheets/d/1ofm8RRBomgB_wxKT5qXeEejzWAvvk2wuxwGHu2ZJsu4/edit?usp=sharing)
-  * [Doxygen generated HTML documentation (zipped Folder)](https://drive.google.com/file/d/0B_mJlpVNDgVjNERDME4xeDd3eW8/view?usp=sharing)
-  * [Activity Diagram](http://i.imgur.com/O8lkOUC.png)
+# Project Implementation
 
-**Research Topics**
-  * [Semantic Tagging and Searching](SemanticTaggingSearching)
-  * [Crowd Sourcing](Crowdsourcing)
-  * [Android Application Development](AndroidApplicationDevlopment)
+## User table
+* [Theoretical design of the user table](Theoretical-design-of-the-user-table)
 
-**Meeting Notes**
 
-*CMPE 451 Meetings*
-  * [19.10.2015](Meeting_19102015)
-  * [14.10.2015](Meeting_14102015)
-  * [13.10.2015](Meeting_13102015)
-  * [12.10.2015](Meeting_12102015)
+# Project Documentation
 
-*CMPE 352 Meetings*
-  * [Meeting 1 on 16.02.15](Meeting_1)
-  * [Meeting 2 on 20.02.15](Meeting_2)
-  * [Meeting 3 on 03.03.15](Meeting_3)
-  * [Meeting 4 on 06.03.15](Meeting_4)
-  * [Meeting 5 on 13.03.15](Meeting_5)
-  * [Meeting 6 on 18.03.15](Meeting_6)
-  * [Meeting 7 on 20.03.15](Meeting_7)
-  * [Meeting 8 on 27.04.15](Meeting_8)
+* [User Stories](UserStories)
 
-**Customer Meeting Notes**
-  * [Customer Meeting #1 on 04/03/15](CustomerMeeting_1)
-  * [Customer Meeting #2 on 26/03/15](CustomerMeeting_2)
+* [Domain Analysis](DomainAnalysis)
 
-**Group members**
-  * [Abdullah Hanefi Önaldı](HanefiOnaldi)
-  * [Arda Akdemir](ArdaAkdemir)
-  * [Buket Yılmazel](BuketYilmazel)
-  * [Can Güler](CanGuler)
-  * [Hakan Şahin](HakanSahin)
-  * [Mehmet Burak Kurutmaz](MehmetBurakKurutmaz)
-  * [Melih Demirören](MelihDemiroren)
-  * [Murat Akif Dumlu](MuratAkifDumlu)
-  * [Murat Can Karacabey](MuratCanKaracabey)
-  * [Mustafa Tuğrul Özşahin](MustafaTugrulOzsahin)
-  * [Ömer Ulusal](OmerUlusal)
+* ## Requirements
+
+  * [Requirements - Version 1.0](Requirements)
+
+  * [Requirements - Version 1.1](Requirements_1_1)
+
+* [Scenarios](Scenarios)
+
+* [Use Cases](UseCases)
+
+* ## Mockups
+  * [Mockup for Mobile](MockupforMobile)
+
+  * [Mockup for Web](MockupforWeb)
+
+* [Class Diagram](ClassDiagram)
+
+* [Sequence Diagrams](SequenceDiagrams)
+
+* [Test Cases](TestCases)
+
+* [Project Plan (Project Libre File)](https://www.dropbox.com/sh/wltevlf2fiiw8ag/AAB7ZPELgBAaMhqexQjDL4x_a/XploreProjectPlan6.pod?dl=1)
+
+* [RAM (Google Sheets)](https://docs.google.com/spreadsheets/d/1ofm8RRBomgB_wxKT5qXeEejzWAvvk2wuxwGHu2ZJsu4/edit?usp=sharing)
+
+* [Doxygen generated HTML documentation (zipped Folder)](https://drive.google.com/file/d/0B_mJlpVNDgVjNERDME4xeDd3eW8/view?usp=sharing)
+
+* [Activity Diagram](http://i.imgur.com/O8lkOUC.png)
+
+
+# Research Topics
+
+* [Semantic Tagging and Searching](SemanticTaggingSearching)
+
+* [Crowd Sourcing](Crowdsourcing)
+
+* [Android Application Development](AndroidApplicationDevlopment)
+
+
+# Meeting Notes
+
+## CMPE 451 Meetings
+
+* [19.10.2015](Meeting_19102015)
+
+* [14.10.2015](Meeting_14102015)
+
+* [13.10.2015](Meeting_13102015)
+
+* [12.10.2015](Meeting_12102015)
+
+## CMPE 352 Meetings
+
+* [Meeting 1 on 16.02.15](Meeting_1)
+
+* [Meeting 2 on 20.02.15](Meeting_2)
+
+* [Meeting 3 on 03.03.15](Meeting_3)
+
+* [Meeting 4 on 06.03.15](Meeting_4)
+
+* [Meeting 5 on 13.03.15](Meeting_5)
+
+* [Meeting 6 on 18.03.15](Meeting_6)
+
+* [Meeting 7 on 20.03.15](Meeting_7)
+
+* [Meeting 8 on 27.04.15](Meeting_8)
+
+## Customer Meeting Notes
+
+* [Customer Meeting #1 on 04/03/15](CustomerMeeting_1)
+
+* [Customer Meeting #2 on 26/03/15](CustomerMeeting_2)
+
+
+# Group members
+
+* [Abdullah Hanefi Önaldı](HanefiOnaldi)
+
+* [~~Arda Akdemir~~](ArdaAkdemir)
+
+* [~~Buket Yılmazel~~](BuketYilmazel)
+
+* [Can Güler](CanGuler)
+
+* [Hakan Şahin](HakanSahin)
+
+* [Mehmet Burak Kurutmaz](MehmetBurakKurutmaz)
+
+* [Melih Demirören](MelihDemiroren)
+
+* [Murat Akif Dumlu](MuratAkifDumlu)
+
+* [Murat Can Karacabey](MuratCanKaracabey)
+
+* [~~Mustafa Tuğrul Özşahin~~](MustafaTugrulOzsahin)
+
+* [Ömer Ulusal](OmerUlusal)
