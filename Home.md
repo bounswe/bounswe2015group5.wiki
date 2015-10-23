@@ -52,7 +52,10 @@ This application will have an android based web client as well as web client. In
 
 ## Meeting Notes ##
 ### CMPE 451 Meetings ###
+  * [19.10.2015](Meeting_19102015)
   * [14.10.2015](Meeting_14102015)
+  * [13.10.2015](Meeting_13102015)
+  * [12.10.2015](Meeting_12102015)
 
 ### CMPE 352 Meetings ###
   * [Meeting 1 on 16.02.15](Meeting_1)
