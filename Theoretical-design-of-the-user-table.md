@@ -1,6 +1,4 @@
-# Theoretical design of the user table
-
-## User table
+# User table
 
 User table shall have following fields:
 * user id: An integer. Distinct for all entries.
@@ -11,7 +9,7 @@ User table shall have following fields:
 
 I omitted a possible username field on purpose. I find logging in with email address much more convenient than logging in with a username. Other than logging in we can display user's full name wherever identification is necessary.
 
-## User specialty table
+# User specialty table
 
 A user may have several specialties. So we will have a separate table for those.
 
@@ -19,7 +17,7 @@ User specialty table shall have following fields:
 * user id: Foreign key from user table.
 * specialty: A string describing one of user's specialties.
 
-## User interest table
+# User interest table
 
 A user may have several interests. So we will have a separate table for those.
 
@@ -29,20 +27,20 @@ User interest table shall have following fields:
 
 We may this table's implementation until the tag table is designed and implemented.
 
-## Example
+# Example
 
 At that point, I find providing an example beneficial. Here a hypothetical state of those three tables in a 2 user environment:
 
 _Note that these are symbolic representations of the tables. For many practical reasons, in implementation we may want to have field names that doesn't contain empty spaces._
 
-### User table
+## User table
 
 | user id | email | hashed password | given name | surname |
 | ------- | ----- | --------------- | ---------- | ------- |
 | 1 | llehrman@example.com | 263b4 | Leisha | Lehrman |
 | 2 | rrexford@example.com | 61eb0 | Roberto | Rexford |
 
-### User specialty table
+## User specialty table
 
 | user id | specialty |
 | ------- | --------- |
@@ -51,7 +49,7 @@ _Note that these are symbolic representations of the tables. For many practical 
 | 1 | Motorcycle enthusiast |
 | 1 | Franz Kafka expert |
 
-### User interest table
+## User interest table
 
 | user id | tag id |
 | ------- | ------ |
