@@ -31,7 +31,7 @@
 
 * [Test Cases](TestCases)
 
-* [Project Plan (Project Libre File)](https://www.dropbox.com/sh/wltevlf2fiiw8ag/AAB7ZPELgBAaMhqexQjDL4x_a/XploreProjectPlan6.pod?dl=1)
+* [Project Plan (Project Libre File)](https://github.com/bounswe/bounswe2015group5/blob/master/XploreV2.pod)
 
 * [RAM (Google Sheets)](https://docs.google.com/spreadsheets/d/1ofm8RRBomgB_wxKT5qXeEejzWAvvk2wuxwGHu2ZJsu4/edit?usp=sharing)
 
