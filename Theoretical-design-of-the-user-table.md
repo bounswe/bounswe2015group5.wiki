@@ -33,7 +33,7 @@ We may this table's implementation until the tag table is designed and implement
 
 At that point, I find providing an example beneficial. Here a hypothetical state of those three tables in a 2 user environment:
 
-Note that these are symbolic representations of the tables. For many practical reasons, in implementation we may want to have field names that doesn't contain empty spaces. 
+_Note that these are symbolic representations of the tables. For many practical reasons, in implementation we may want to have field names that doesn't contain empty spaces._
 
 ### User table
 
@@ -60,7 +60,7 @@ Note that these are symbolic representations of the tables. For many practical r
 | 2 | 190 |
 | 1 | 762 |
 
-In not yet implemented tag table those tag id's may correspond to following topics.
+In not-yet-implemented tag table those tag ids may correspond to following topics.
 73: forensic medicine
 12: political theory
 190: polish justice system
