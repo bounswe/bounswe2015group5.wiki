@@ -26,7 +26,7 @@ Contibution-Tag table shall have following fields:
 
 # Example
 
-_Note that these are symbolic representations of the tables.
+_Note that these are symbolic representations of the tables._
 
 ## Contribution table
 
