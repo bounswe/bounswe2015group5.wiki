@@ -2,7 +2,7 @@
 
 ## User table
 * [Theoretical design of the user table](Theoretical-design-of-the-user-table)
-* [Theoretical design of the contributiontable](Theoretical-design-of-the-contribution-table)
+* [Theoretical design of the contribution table](Theoretical-design-of-the-contribution-table)
 
 
 # Project Documentation
