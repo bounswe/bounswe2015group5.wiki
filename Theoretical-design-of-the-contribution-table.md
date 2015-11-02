@@ -32,7 +32,7 @@ _Note that these are symbolic representations of the tables._
 
 | id | user id | title | content | type | date |
 | -- | ------- | ----- | ------- | ---- | ---- |
-| 1 | 2 | Flaw in the internet privacy law's 23th article | I found following flaw in the 23th article: Consider the situation where ... | 4 | 13/09/2011 |
+| 1 | 2 | Flaw in the internet privacy law's 23th article | I found following flaw in the 23th article: Consider the situation where... | 4 | 13/09/2011 |
 | 2 | 1 | A resourceful paper on the motorcycle shootings' forensics | http://www.example.com/moto-shot-fore.pdf | 1 | 24/10/2012 |
 
 ## Contribution Type table
