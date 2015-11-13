@@ -69,9 +69,18 @@ After our milestone presentation, we discussed with our instructors (Suzan ÃœskÃ
 1. We didn't take enough time to populate our sample database with care.
 2. This milestone's objectives doesn't include the implementation of the tags (high level concepts of our system).
 
+## Actions planned based on your assessments
+
 We realized that we should have presented it, after telling our audience following story:
 >  Our system doesn't have tags yet. Tags represent our system's high level concepts. For this demo, assume that we clicked on "Volkswagen's emission scandal" tag and landed on that page. 
 
-## Actions planned based on your assessments
+For the next milestone we plan to present mock-ups for not implemented parts and go over them bu telling a hypothetical story until landing on a page which is implemented. Then the demo will continue with implemented pages.
 
 ## Brief description of next milestone
+
+For the next milestone at 01.12.2015 we plan to implement:
+
+* Rating system
+* Comment system
+
+We also plan to make an exploratory research on graph visualization algorithms and frameworks.
