@@ -2,6 +2,14 @@
 
 ## Objectives
 
+* Have a running back-end server
+* Synchronize the team in terms of development environment setup
+* Implement following functionalities for web and Android applications:
+  * User registration
+  * User login
+  * Contribution creation 
+  * Contribution reading
+
 ## Major work
 
 ## Description and evidence
