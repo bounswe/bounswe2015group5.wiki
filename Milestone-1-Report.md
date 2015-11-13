@@ -65,6 +65,7 @@ Plan is executed as in the project plan.
 ### Alignment with customer
 
 After our milestone presentation, we discussed with our instructors (Suzan Üsküdarlı and Alp Kındıroğlu). After the milestone, they were worried about our understanding of the project. Because the sample contributions in the application weren't reflecting its purpose. Contributions about different topics were presented on the same page. This mistake had two sources:
+
 1. We didn't take enough time to populate our sample database with care.
 2. This milestone's objectives doesn't include the implementation of the tags (high level concepts of our system).
 
