@@ -12,6 +12,22 @@
 
 ## Major work
 
+* Design of the user and contribution tables (with their dependent tables)
+* Java `Servlet`s for:
+  * User registration
+  * User login
+  * Contribution creation
+  * Listing of all contributions
+  * Retrieval of logged in user's information
+* Java `Class` for database connection
+* An HTML page implementing following functionality with JavaScript:
+  * Login
+  * Signup
+  * Contribute
+  * List all contributions
+* An android application implementing following functionality:
+
+
 ## Description and evidence
 
 ## Assessment
