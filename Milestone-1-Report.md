@@ -31,18 +31,27 @@
 ## Description and evidence
 
 [Back-end and web application repository](../tree/master/Xplore)
+[Web application](http://52.89.206.180:8080/Xplore/)
+[Android application](https://www.dropbox.com/s/nt2tvk9y044xf4s/Xplore.apk?dl=0)
+[Milestone presentation slides](https://slack-files.com/T0C4HF820-F0E7B61EH-9a97ccde7f)
 
 ## Assessment
 
-## How well the objectives were met
+### How well the objectives were met
 
-## Tools and technologies
+All objectives were met. But after seeing milestone presentations of other groups, we decided to deploy an eye-candy template for web application.
 
-## Execution of plan
+### Tools and technologies
 
-## Team process management
+All back-end code was written in Java using `Servlet`s. As database we used MySQL. NetBeans IDE was preferred due to its painless installation process of necessary software stack.
+Web front-end is developed in HTML, CSS, and JavaScript.
+Android application is developed using Android Studio.
 
-## Alignment with customer
+### Execution of plan
+
+### Team process management
+
+### Alignment with customer
 
 ## Actions planned based on your assessments
 
