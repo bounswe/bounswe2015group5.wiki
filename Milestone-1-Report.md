@@ -1,4 +1,4 @@
-# Milestone 1 10.11.2015
+# Milestone 1 at 10.11.2015
 
 ## Objectives
 
