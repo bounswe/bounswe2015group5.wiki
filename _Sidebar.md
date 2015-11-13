@@ -1,5 +1,8 @@
 # Project Implementation
 
+## Milestone 1
+* [Milestone 1 report](Milestone-1-Report)
+
 ## User table
 * [Theoretical design of the user table](Theoretical-design-of-the-user-table)
 * [Theoretical design of the contribution table](Theoretical-design-of-the-contribution-table)
