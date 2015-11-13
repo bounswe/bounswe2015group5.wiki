@@ -31,8 +31,11 @@
 ## Description and evidence
 
 [Back-end and web application repository](../tree/master/Xplore)
+
 [Web application](http://52.89.206.180:8080/Xplore/)
+
 [Android application](https://www.dropbox.com/s/nt2tvk9y044xf4s/Xplore.apk?dl=0)
+
 [Milestone presentation slides](https://slack-files.com/T0C4HF820-F0E7B61EH-9a97ccde7f)
 
 ## Assessment
@@ -44,14 +47,29 @@ All objectives were met. But after seeing milestone presentations of other group
 ### Tools and technologies
 
 All back-end code was written in Java using `Servlet`s. As database we used MySQL. NetBeans IDE was preferred due to its painless installation process of necessary software stack.
-Web front-end is developed in HTML, CSS, and JavaScript.
-Android application is developed using Android Studio.
+
+Web front-end was developed in HTML, CSS, and JavaScript.
+
+Android application was developed using Android Studio.
+
+Git was used (through GitHub) for version controlling. GitHub issues was used to keep track of work done.
+
+Slack was used for the communication of the important information (information that you don't want to lose between countless number of WhatsApp messages). Other than that communication was on WhatsApp.
 
 ### Execution of plan
+
+Plan is executed as in the project plan.
 
 ### Team process management
 
 ### Alignment with customer
+
+After our milestone presentation, we discussed with our instructors (Suzan Üsküdarlı and Alp Kındıroğlu). After the milestone, they were worried about our understanding of the project. Because the sample contributions in the application weren't reflecting its purpose. Contributions about different topics were presented on the same page. This mistake had two sources:
+1. We didn't take enough time to populate our sample database with care.
+2. This milestone's objectives doesn't include the implementation of the tags (high level concepts of our system).
+
+We realized that we should have presented it, after telling our audience following story:
+>  Our system doesn't have tags yet. Tags represent our system's high level concepts. For this demo, assume that we clicked on "Volkswagen's emission scandal" tag and landed on that page. 
 
 ## Actions planned based on your assessments
 
