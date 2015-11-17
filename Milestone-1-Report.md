@@ -26,7 +26,10 @@
   * Contribute
   * List all contributions
 * An android application implementing following functionality:
-
+  * Login
+  * Signup
+  * Contribute
+  * List all contributions (Both guests and registered users)
 
 ## Description and evidence
 
