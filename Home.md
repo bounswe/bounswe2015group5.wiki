@@ -1,4 +1,4 @@
-![](http://imgur.com/uDB3tp6)
+![http://imgur.com/uDB3tp6](http://imgur.com/uDB3tp6)
 
 # Xplore: Connecting the dots #
 
