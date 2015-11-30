@@ -1,4 +1,5 @@
-![http://imgur.com/LbvGIEI](http://imgur.com/LbvGIEI)
+![](http://imgur.com/mlBNi3Y)
+
 
 # Xplore: Connecting the dots #
 
