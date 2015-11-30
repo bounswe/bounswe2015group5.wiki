@@ -1,3 +1,4 @@
+![](http://imgur.com/WzHF1i7)
 ![http://imgur.com/WzHF1i7](http://imgur.com/WzHF1i7)
 
 # Xplore: Connecting the dots #
@@ -63,7 +64,6 @@ This application will have an android based web client as well as web client. In
   * [Meeting 3 on 03.03.15](Meeting_3)
   * [Meeting 4 on 06.03.15](Meeting_4)
   * [Meeting 5 on 13.03.15](Meeting_5)
-  * [Meeting 6 on 18.03.15](Meeting_6)
   * [Meeting 7 on 20.03.15](Meeting_7)
   * [Meeting 8 on 27.04.15](Meeting_8)
 
