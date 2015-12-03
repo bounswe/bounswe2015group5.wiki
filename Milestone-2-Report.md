@@ -45,10 +45,10 @@ The main elements of the milestone which are rating,tagging and adding are great
 
 ### Our Terminology: A Good Example
 
-Tag:
+_Tag_:
     Syria, Terrorism
-Contribution: 
-    Russian Airstrikes in Syria Seem to Be Hurting Civilians
+_Contribution_: 
+**    Russian Airstrikes in Syria Seem to Be Hurting Civilians**
        One airstrike hit a post office, part of a series of strikes that killed 17 civilians. At least four other attacks targeted hospitals. An airstrike on Sunday hit a marketplace, killing at least 30 people.
 
 ### Tools and technologies
