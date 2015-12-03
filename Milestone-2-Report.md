@@ -49,6 +49,7 @@ _Tag_:
 _Contribution_: 
 
 >**Russian Airstrikes in Syria Seem to Be Hurting Civilians**
+
 One airstrike hit a post office, part of a series of strikes that killed 17 civilians. At least four other attacks targeted hospitals. An airstrike on Sunday hit a marketplace, killing at least 30 people.
 
 ### Tools and technologies
