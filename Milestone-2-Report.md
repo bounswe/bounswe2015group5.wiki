@@ -39,7 +39,7 @@ for both Web and Android clients.
 
 ### How well the objectives were met
 
-The main elements of the milestone which are rating,tagging and adding are greatly satisfied.On the other hand,with choosing the correct examples of the data to trigger the system the system has proven its functionality to meet the customer's needs.
+The main elements of the milestone which are rating,tagging and adding are greatly satisfied.On the other hand,with choosing the correct examples of the data to populate and also to trigger the system,it has proven its functionality to meet the customer's needs by this milestone.
 
 ### Our Terminology: A Good Example
 
