@@ -87,5 +87,7 @@ For the next milestone at 22.12.2015 we plan to implement:
 * Graph visualization
 * Semantic tagging
 * User profile
-* Research on REST instead of handmade Servlet
+
+
+and we also plan to gather information about REST to check its usage instead of handmade Servlet.
  
