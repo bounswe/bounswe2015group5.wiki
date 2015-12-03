@@ -1,4 +1,4 @@
-# Milestone 2 at 1.12.2015
+* # Milestone 2 at 1.12.2015
 
 ## Objectives
 
@@ -69,14 +69,14 @@ Plan is executed as in the project plan.
 
 ### Process Evaluation
 Things that we’ve improved:
-*Parallel and peer-reviewed working principle
-*Cross teams and inside team 
-*Better understanding of customer needs
-*Emphasize on semantic tags, visualization
+* Parallel and peer-reviewed working principle
+* Cross teams and inside team 
+* Better understanding of customer needs
+* Emphasize on semantic tags, visualization
 
 Things that still need to be improved:
-*Difficulty making decisions
-*Evaluation of alternative technologies 
+* Difficulty making decisins
+* Evaluation of alternative technologies 
 
 
 ## Brief description of next milestone
