@@ -19,9 +19,9 @@ for both Web and Android clients.
   * Searching by Tag
   * Rating Contribution
 * Html pages for the following functionalities(Javascript included):
-  * Comment
-  * Rate
-  * Tag
+  * Commenting
+  * Rating
+  * Tagging
 * An android application implementing following functionalities:
   * Rating
   * Commenting
@@ -32,8 +32,6 @@ for both Web and Android clients.
 [Back-end and web application repository](../tree/master/Xplore)
 
 [Web application](http://52.89.206.180:8080/Xplore/)
-
-[Android application](https://www.dropbox.com/s/nt2tvk9y044xf4s/Xplore.apk?dl=0)
 
 [Milestone presentation slides](https://xploreteam.slack.com/files/mertoguz/F0FK77SRJ/xplore-milestone2_presentation.pptx)
 
@@ -46,10 +44,10 @@ The main elements of the milestone which are rating,tagging and adding are great
 ### Our Terminology: A Good Example
 
 _Tag_:
-    Syria, Terrorism
+    > Syria, Terrorism
 _Contribution_: 
-**    Russian Airstrikes in Syria Seem to Be Hurting Civilians**
-       One airstrike hit a post office, part of a series of strikes that killed 17 civilians. At least four other attacks targeted hospitals. An airstrike on Sunday hit a marketplace, killing at least 30 people.
+**    > Russian Airstrikes in Syria Seem to Be Hurting Civilians**
+       > One airstrike hit a post office, part of a series of strikes that killed 17 civilians. At least four other attacks targeted hospitals. An airstrike on Sunday hit a marketplace, killing at least 30 people.
 
 ### Tools and technologies
 
