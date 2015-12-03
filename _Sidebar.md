@@ -2,7 +2,7 @@
 
 ## Milestone 1
 * [Milestone 1 report](Milestone-1-Report)
-* [Milestone 1 report](Milestone-2-Report)
+* [Milestone 2 report](Milestone-2-Report)
 
 ## User table
 * [Theoretical design of the user table](Theoretical-design-of-the-user-table)
