@@ -33,7 +33,7 @@ for both Web and Android clients.
 
 [Web application](http://52.89.206.180:8080/Xplore/)
 
-[Milestone presentation slides](https://xploreteam.slack.com/files/mertoguz/F0FK77SRJ/xplore-milestone2_presentation.pptx)
+[Milestone presentation slides](https://files.slack.com/files-pri/T0C4HF820-F0FK77SRJ/download/xplore-milestone2_presentation.pptx)
 
 ## Assessment
 
