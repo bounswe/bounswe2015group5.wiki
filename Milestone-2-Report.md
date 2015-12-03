@@ -75,7 +75,7 @@ Things that we’ve improved:
 * Emphasize on semantic tags, visualization
 
 Things that still need to be improved:
-* Difficulty making decisins
+* Difficulty making decisions
 * Evaluation of alternative technologies 
 
 
