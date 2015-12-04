@@ -27,6 +27,7 @@ for both Web and Android clients.
   * Commenting
   * Viewing contributions with ratings and comments
 * Populating the database with realistic data to make the customer embody the functionality and the concept of the system.
+
 ## Description and evidence
 
 [Back-end and web application repository](../tree/master/Xplore)
