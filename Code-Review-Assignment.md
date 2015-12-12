@@ -1,2 +1,9 @@
-* Code review done by Mert Oguz, to the Hakan Sahin's commit [3c3560d](https://github.com/bounswe/bounswe2015group5/commit/3c3560df30ed3c59f2eca08507241844d8870564):
+# Code review done by Mert Oguz, to the Hakan Sahin's commit [3c3560d](https://github.com/bounswe/bounswe2015group5/commit/3c3560df30ed3c59f2eca08507241844d8870564):
+
+# Code of @abdullahanefi reviewed by @canguler:
+
+Code review is entered as a comment to the end of the commit page. Some inline commenting is used for style reviews (but they're also included in the review comment at the end of the page).
+
+https://github.com/bounswe/bounswe2015group5/commit/dcea5f680623ff48d041c4342a3aa6298da7af8c
+
 
