@@ -13,3 +13,9 @@ https://github.com/bounswe/bounswe2015group5/commit/dcea5f680623ff48d041c4342a3a
  Code review is entered as a comment to the end of the commit page. Some inline commenting is used for style reviews.
 
 https://github.com/bounswe/bounswe2015group5/commit/71b1bce7d2b4059e548cde7d6a5eb3ac85292e3e
+
+# Code of [@moguz](https://github.com/bounswe/bounswe2015group5/commits/master?author=moguz) reviewed by [@haknsahn](https://github.com/bounswe/bounswe2015group5/commits/master?author=haknsahn):
+
+ Code review is entered as inline comments and a summarising comment to the end of the commit page.
+
+https://github.com/bounswe/bounswe2015group5/commit/29df5c8b639d76fe52a74aa1ec236d3c4a8e7787
