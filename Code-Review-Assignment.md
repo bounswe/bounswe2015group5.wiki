@@ -8,4 +8,8 @@ Code review is entered as a comment to the end of the commit page. Some inline c
 
 https://github.com/bounswe/bounswe2015group5/commit/dcea5f680623ff48d041c4342a3aa6298da7af8c
 
+# Code of @mehmetburakkurutmaz reviewed by @abdullahanefi:
 
+ Code review is entered as a comment to the end of the commit page. Some inline commenting is used for style reviews.
+
+https://github.com/bounswe/bounswe2015group5/commit/71b1bce7d2b4059e548cde7d6a5eb3ac85292e3e
