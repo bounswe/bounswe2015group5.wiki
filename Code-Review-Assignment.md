@@ -19,3 +19,9 @@ https://github.com/bounswe/bounswe2015group5/commit/71b1bce7d2b4059e548cde7d6a5e
  Code review is entered as inline comments and a summarising comment to the end of the commit page.
 
 https://github.com/bounswe/bounswe2015group5/commit/29df5c8b639d76fe52a74aa1ec236d3c4a8e7787
+
+# Code of [@canguler](https://github.com/bounswe/bounswe2015group5/commits/master?author=canguler) reviewed by [@mehmetburakkurutmaz](https://github.com/bounswe/bounswe2015group5/commits/master?author=mehmetburakkurutmaz):
+
+ Code review is entered as inline comments and a summarising comment to the end of the commit page.
+
+https://github.com/bounswe/bounswe2015group5/commit/d49a749320195b922472f38c96cbb087a5511d35
