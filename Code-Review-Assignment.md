@@ -24,6 +24,8 @@ https://github.com/bounswe/bounswe2015group5/commit/29df5c8b639d76fe52a74aa1ec23
 
  Code review is entered as inline comments and a summarising comment to the end of the commit page.
 
+_Code changed accordingly with commit 128abdb._
+
 https://github.com/bounswe/bounswe2015group5/commit/d49a749320195b922472f38c96cbb087a5511d35
 
 # Code of @mrtcnkrby reviewed by @ulusalomer:
@@ -31,4 +33,3 @@ https://github.com/bounswe/bounswe2015group5/commit/d49a749320195b922472f38c96cb
  Code review is entered as a comment to the end of the commit page. Some inline commenting is used for style reviews.
 
 https://github.com/bounswe/bounswe2015group5/commit/b6af1d30fad8fdd42eeb275d75880c3cf9117022
-
