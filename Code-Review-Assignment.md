@@ -26,7 +26,7 @@ https://github.com/bounswe/bounswe2015group5/commit/29df5c8b639d76fe52a74aa1ec23
 
 https://github.com/bounswe/bounswe2015group5/commit/d49a749320195b922472f38c96cbb087a5511d35
 
-_Code changed accordingly with commit 128abdb._
+_Code changed accordingly with commit [128abdb](https://github.com/bounswe/bounswe2015group5/commit/128abdb441b67a700439532c9a276737e3f49478)._
 
 # Code of @mrtcnkrby reviewed by @ulusalomer:
 
