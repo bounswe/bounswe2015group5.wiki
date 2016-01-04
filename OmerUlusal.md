@@ -1,4 +1,4 @@
-https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xap1/v/t1.0-1/p320x320/10931332_10153069806184993_4582406913729251528_n.jpg?oh=236285128047322b910d591350c8ed2c&oe=5554119E&__gda__=1434839883_bc673c3b815e8a500609b7ae6a7eb178
+https://avatars0.githubusercontent.com/u/11006111?v=3&u=6e88ec818fccbe18887405e0995f32b25f31df62&s=140
 
 I am a student studying Computer Engineering in Bogazici University.
 
