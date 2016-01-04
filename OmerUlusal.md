@@ -13,7 +13,4 @@ I am an undergraduate student in the [Computer Engineering Department](http://ww
 
 ## Contact Info: ##
 
----
-
-
   * **Email:** [ulusalomer@gmail.com](mailto:ulusalomer@gmail.com)
