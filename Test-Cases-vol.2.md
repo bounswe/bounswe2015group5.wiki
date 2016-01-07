@@ -1,4 +1,4 @@
-# Test Cases #
+# Test Cases vol.2 #
 These are the test cases corresponding to the use cases in the Use Cases page. Each test case has an id: TC# which shows the use case number it belongs to.
 
 
