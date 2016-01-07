@@ -45,6 +45,7 @@ This application will have an android based web client as well as web client. In
   * [RAM (Google Sheets)](https://docs.google.com/spreadsheets/d/1ofm8RRBomgB_wxKT5qXeEejzWAvvk2wuxwGHu2ZJsu4/edit?usp=sharing)
   * [Doxygen generated HTML documentation (zipped Folder)](https://drive.google.com/file/d/0B_mJlpVNDgVjNERDME4xeDd3eW8/view?usp=sharing)
   * [Activity Diagram](http://i.imgur.com/O8lkOUC.png)
+  * [UserManual](UserManual)
 
 ## Research Topics ##
   * [Semantic Tagging and Searching](SemanticTaggingSearching)
