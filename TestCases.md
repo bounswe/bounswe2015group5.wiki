@@ -91,7 +91,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** Hanefi Önaldı
+**Test Executed By:** Melih Demirören
 
 **Test Execution Date:** 07.01.2016
 
@@ -110,7 +110,8 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 **Postconditions:**
   * User sees a contribution that matches the given searching query.
 
-### Test Case ID: TC4 ###
+
+### Test Case ID: TC5 ###
 
 **Test Priority:** Medium
 
@@ -124,7 +125,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** Melih Demirören
+**Test Executed By:** Çağlayan Aras
 
 **Test Execution Date:** 07.01.2016
 
@@ -139,14 +140,14 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
 | 1 |  Click on add contribution button placed on the page |  | Contribution form will be appeared | Contribution form appeared | Pass |  |
 | 2 | Add title to contribution and tags | text = " The first station of Hisarüstü-Levent subway is Levent", tags= "metro(metro)" | System autocompletes tags | System autocompleted tags and recomended tags | Pass |  |
-| 3 | Click on Send button | | Contribution's page appears | Contribution's appeared with username, title and tags | Pass | The graph located in left is updated |
+| 3 | Click on Contribute button | | Contribution's page appears | Contribution's page appeared with username, title and tags | Pass | The graph located in left is updated |
 
-**Post-conditions:** Users contribution will be shown on the case page.
+**Post-conditions:** Users contribution will be shown.
 
 ---
 
 
-### Test Case ID: TC5 ###
+### Test Case ID: TC6 ###
 
 **Test Priority:** Medium
 
@@ -160,7 +161,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** Melih Demirören
+**Test Executed By:** Mert Çotuk
 
 **Test Execution Date:** 07.01.2016
 
@@ -195,9 +196,9 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Test Designed Date:** 29.03.2015
 
-**Test Executed By:** _N/A_
+**Test Executed By:** Umut Gülsün
 
-**Test Executed Date:** _N/A_
+**Test Executed Date:** 07.01.2016
 
 **Pre-conditions:**
   * Registered user is logged in.
@@ -208,55 +209,17 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Navigate to the page of the case on which the contribution that will be commented sits. | URL | The contribution that will be commented is visible. | _N/A_ | _N/A_ |  |
-| 2 | Click on the comment button just below the contribution text. |  | Comment button will disappear, a multilined text box will appear instead just below the contribution. | _N/A_ | _N/A_ |  |
-| 3 | Write the comment, and click on the send button. | 'Great contribution if you can support it with an evidence' | Indented comment will be visible under the contribution. | _N/A_ | _N/A_ |  |
+| 1 | Navigate to the page of the tag on which the contribution that will be commented sits. | URL=http://ec2-52-35-108-249.us-west-2.compute.amazonaws.com:8080/XploreProject/#/viewTag/1 | The contribution that will be commented is visible. | Contribution's page opened with Comments Button | Pass |  |
+| 2 | Click on the comments button just below the contribution text. |  | Contribution's comment page appears, a multilined text box will appear instead just below the contribution. | Comments of the contribution is appeared with a text box and comment button | Pass |  |
+| 3 | Write the comment, and click on the Comment button. | comment='Great contribution if you can support it with an evidence' | Indented comment will be visible under the contribution. | Comment is added below the contribution | Pass |  |
+
+**Post-conditions:**
+  * Both guests and registered users shall be able to see the comments.
 
 **Post-conditions:**
   * Both guests and registered users shall be able to see the comments.
 
 ---
-
-
-### **Test Case ID:** TC9 ###
-
-**Test Priority:** Medium
-
-**Module Name:** Rating Comments
-
-**Test Title:** Verify registered users are able to rate comments of a contribution
-
-**Description:** Test that a registered user can rate a comment of a contribution
-
-**Test Designed By:** [Hakan Şahin](HakanSahin)
-
-**Test Design Date:** 29.03.2015
-
-**Test Executed By:** N/A
-
-**Test Execution Date:** N/A
-
-**Pre-conditions:**
-
-  * Registered user is logged in.
-
-**Dependencies:** N/A
-
-**Steps:**
-
-| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
-|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Navigate to the page containing the contribution | URL | Contribution and its comments are visible. | N/A | N/A |   |
-| 2 | Click on one of the comments of the contribution | text = "Hisarüstü-Levent Subway will be opened in the fisrt quarter of 2015" | A popup box containing 2 slider items (for accuracy and efficiency) appears. | N/A | N/A |
-| 3 | Arrange sliders and click on the "Submit" button | efficiency=1, accuracy=1, Menu Item Clicked | A notification indicating the status of the rating comment action appears. | N/A | N/A |   |
-
-**Postconditions:**
-
-  * System added new rating to the comment.
-  * User's rating is visible on the comment.
-
----
-
 
 ### **Test Case ID:** TC10 ###
 
@@ -264,17 +227,17 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Module Name:** Tagging
 
-**Test Title:** Verify registered users are able to add tags to an existing case
+**Test Title:** Verify registered users are able to add tags contributions
 
-**Description:** Test that a registered user can add a tag to an existing case
+**Description:** Test that a registered user can add a tag to contribution
 
 **Test Designed By:**  [Hakan Şahin](HakanSahin)
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** N/A
+**Test Executed By:** Mustafa Oğuzhan Karakaya
 
-**Test Execution Date:** N/A
+**Test Execution Date:** 07.01.2016
 
 **Pre-conditions:**
 
@@ -286,56 +249,17 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Navigate to the page containing the case | URL | Case and its tags are visible. | N/A | N/A |   |
-| 2 | Click on 'Add Tag' button | Menu Item Clicked | A popup box containing a text field (for tag) appears. | N/A | N/A |
-| 3 | Fill the text box and click on the "Submit" button | tag = "Hisarüstü-Levent Subway"<br /> Menu Item Clicked | A notification indicating the status of the tagging action appears and <br /> tag section is updated to include new tag. | N/A | N/A |   |
+| 1 |  Click on add contribution button placed on the page |  | Contribution form will be appeared | Contribution form appeared | Pass |  |
+| 2 | Add title to contribution and tags | text = " Cumhuriyet daily’s Dundar, Gul arrested over report on Syria arms transfer", tags= "Justice System" | System autocompletes tags | System highlighted similar tags and added tags to tags area | Pass |  |
+| 3 | Click on Contribute button | | Contribution's page appears | Contribution's appeared with username, title and tags | Pass |  |
+
 
 **Postconditions:**
 
-  * System added new tag to the case.
-  * User's tag is visible on the tag section of the case.
+  * System added new tags to the contribution.
+  * User's tag is visible on the tag section of the contribution.
 
 ---
-
-
-### **Test Case ID:** TC11 ###
-
-**Test Priority:** Medium
-
-**Module Name:** Rating Tags
-
-**Test Title:** Verify registered user is able to rate tags of a contribution.
-
-**Description:** Test that a registered user can rate a tag of a contribution added by another registered user in terms of accuracy and efficiency.
-
-**Test Designed By:** [Mehmet Burak Kurutmaz](MehmetBurakKurutmaz)
-
-**Test Designed Date:** 29.03.2015
-
-**Test Executed By:** _N/A_
-
-**Test Executed Date:** _N/A_
-
-**Pre-conditions:**
-  * Registered user is logged in.
-
-**Dependencies:** _N/A_
-
-**Steps:**
-
-| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
-|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Navigate to the page containing the contribution | URL | Contribution and its tags are visible | _N/A_ | _N/A_ |  |
-| 2 | Click on one of the tags of the contribution | tag = "earthquake" | A popup box containing 2 slider items (for accuracy and efficiency) appears. | _N/A_ | _N/A_ |  |
-| 3 | Arrange sliders and click on the "Submit" button | efficiency=10, accuracy=10 | A notification indicating the status of the rating action appears. | _N/A_ | _N/A_ |  |
-
-**Post-conditions:**
-  * System saved the rating of the tag for further evaluation.
-  * User's rating is visible on the tag.
-
-
----
-
 
 ### **Test Case ID:** TC12 ###
 
@@ -623,9 +547,9 @@ information about a case by question type of comments.
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** N/A
+**Test Executed By:** Adnan Budak Cengiz
 
-**Test Execution Date:** N/A
+**Test Execution Date:** 07.01.2016
 
 **Precondition:**
   * Registered user must be logged in.
@@ -636,10 +560,10 @@ information about a case by question type of comments.
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User goes to main page.  | URL | Main page is shown. | N/A | N/A |   |
-| 2 | User clicks the search bar. | Menuitem Click | Search bar should be chosen. | N/A | N/A |  |
-| 3 | User writes the keyword. | "Genel Secimler" | Search bar should be filled with "Genel Secimler" | N/A | N/A |  |
-| 4 | User clicks Search button. | Menuitem Click | Search results page is shown, results should include the cases which is semantically similar to 'Genel Secimler' (ex. TBMM) | N/A | N/A |  |
+| 1 | User goes to main page.  | URL=http://ec2-52-35-108-249.us-west-2.compute.amazonaws.com:8080/XploreProject/#/viewTag/1 | Main page is shown. | A page appeared with a welcome post | Pass |   |
+| 2 | User clicks the tag search bar. | Menuitem Click | Tag search bar should be chosen. | Tag search bar appearead opened with a list of tags | Pass |  |
+| 3 | User writes the keyword. | text="Mark Zuckerberg" | Search bar should be filled with "Mark Zuckerberg" | Search bar recommended some tags and concepts | Pass |  |
+| 4 | User clicks the tag or enter. | Menuitem Click | Tag search results page is shown, results should include the cases which is semantically similar to 'Mark Zuckerberg' | Contributions similar to "Mark Zuckerberg" are listed on the right panel | Pass |  |
 
 **Postconditions:**
   * The found semantically related cases will be shown on the search results page along with the direct results (found by word matching).
