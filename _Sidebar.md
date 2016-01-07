@@ -44,6 +44,7 @@
 * [Doxygen generated HTML documentation (zipped Folder)](https://drive.google.com/file/d/0B_mJlpVNDgVjNERDME4xeDd3eW8/view?usp=sharing)
 
 * [Activity Diagram](http://i.imgur.com/O8lkOUC.png)
+* [User Manual](UserManual)
 
 
 # Research Topics
