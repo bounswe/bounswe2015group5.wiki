@@ -92,12 +92,12 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** N/A
+**Test Executed By:** Hanefi Önaldı
 
-**Test Execution Date:** N/A
+**Test Execution Date:** 07.01.2016
 
 **Precondition:**
-  * User is viewing the xplore and able to see the search bar.
+  * User is viewing the Xplore and able to see the search bar.
 
 **Dependencies:** N/A
 
@@ -105,72 +105,32 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User types a query into the search bar.  | " how to search in xplore"| Search result regarding the query is shown. | N/A | N/A |   |
-| 2 | User selects a topic from the search results. | xplore manual | User is directed to the selected topic. | N/A | N/A |  |
+| 1 | User types a query into the search title bar.  | text="Istanbul" | Search result regarding the query is shown. Titles containing freedom is shown | "Istanbul court rejects appeal against arrests of Cumhuriyet daily's Can Dündar, Erdem Gül" title is shown | Pass |   |
+| 2 | User selects a contribution title from the search results. | title="Istanbul court rejects appeal against arrests of Cumhuriyet daily's Can Dündar, Erdem Gül" | User is redirected to Contribution's page | System opened http://ec2-52-35-108-249.us-west-2.compute.amazonaws.com:8080/XploreProject/#/viewContribution/2 page. Contributions body appeared | Pass | Contribution's comments also appeared |
 
 **Postconditions:**
-  * User sees a list of cases that matches the given searching query.
-  * If there is no match for the given searching query, then the system shows a message (No Results Found!) to the user and recommends some popular cases.
+  * User sees a contribution that matches the given searching query.
 
 ### Test Case ID: TC4 ###
 
 **Test Priority:** Medium
 
-**Module Name:** Case Creation
-
-**Test Title:** Case Creation Attempt
-
-**Description:** Registered user attempts to create a case.
-
-**Test Designed By:**  [Arda Akdemir](ArdaAkdemir)
-
-**Test Design Date:** 30.03.2015
-
-**Test Executed By:** N/A
-
-**Test Execution Date:** N/A
-
-**Precondition:**
-  * User must have an account in the system.
-  * User must log in to the system.
-
-**Dependencies:** N/A
-
-**Steps**
-
-| **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
-|:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User clicks on the case creation button.  | URL | A multilined box will appear on the screen for entering the new case. | N/A | N/A |   |
-| 2 | User writes the case title and adds tags | title:" Magnus Carlsen"  tags:"chess prodigy" location tag: "Norway" tag: "Chess" | The added tags and title is viewed on the case creation box. | N/A | N/A |  |
-| 3 | User clicks the send a case button. | URL |The case is created and stored among other cases. | N/A | N/A |  |
-
-**Postconditions:**
-  * Both guests and registered users shall be able to see the cases.
-  * Registered users can vote cases by efficiency and accuracy.
-  * Registered users can post limitless comment to the cases.
-  * Case can be searched via search engine or in the system by typing related words.
-  * The newly created case is also treated as a contribution.
-
-### Test Case ID: TC5 ###
-
-**Test Priority:** Medium
-
 **Module Name:** Adding Contribution
 
-**Test Title:** Add Contribution to the Case
+**Test Title:** Add Contribution
 
-**Description:** Verify registered user is able to add a contribution to the already existing case
+**Description:** Verify registered user is able to add a contribution
 
 **Test Designed By:**  [Buket Yılmazel](BuketYilmazel)
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** N/A
+**Test Executed By:** Melih Demirören
 
-**Test Execution Date:** N/A
+**Test Execution Date:** 07.01.2016
 
 **Pre-conditions:**
-  * Registered user is logged in, and on the page of the case to which he/she wants to contribute.
+  * Registered user is logged in.
 
 **Dependencies:** N/A
 
@@ -178,16 +138,16 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 |  Click on add contribution button placed on the page of the case |  | Contribution part of the case will be appeared | N/A | N/A |   |
-| 2 | Complete contribution and click on Send button | text = " the first station of Hisarüstü-Levent subway is Levent" | Contribution will be shown on the case page | N/A | N/A |
-| 3 | Add new tags that are different from already added ones (optional) | tag = Hisarüstü-Levent subway | Contribution will be found according to new tags| N/A | N/A |   |
+| 1 |  Click on add contribution button placed on the page |  | Contribution form will be appeared | Contribution form appeared | Pass |  |
+| 2 | Add title to contribution and tags | text = " The first station of Hisarüstü-Levent subway is Levent", tags= "metro(metro)" | System autocompletes tags | System autocompleted tags and recomended tags | Pass |  |
+| 3 | Click on Send button | | Contribution's page appears | Contribution's appeared with username, title and tags | Pass | The graph located in left is updated |
 
 **Post-conditions:** Users contribution will be shown on the case page.
 
 ---
 
 
-### Test Case ID: TC6 ###
+### Test Case ID: TC5 ###
 
 **Test Priority:** Medium
 
@@ -201,9 +161,9 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** N/A
+**Test Executed By:** Melih Demirören
 
-**Test Execution Date:** N/A
+**Test Execution Date:** 07.01.2016
 
 **Pre-conditions:**
   * Registered user must be logged in.
@@ -215,9 +175,7 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 |  User click on rating button which is placed under contribution |  | Rating scale will be appeared | N/A | N/A |   |
-| 2 | User choose rating for the contribution | rate = "good"| A notification indicating the status of the rating of contribution appears | N/A | N/A |   |
-| 3 | Click on Send button |  | Rating will be shown on the contribution | N/A | N/A |   |
+| 1 |  User click on Like button which is placed under contribution |  | Rating of the contribution is incremented by 1 | Rating increased by 1 | Pass | Like button is disabled |
 
 **Post-conditions:** Users rating will be visible on the contribution.
 
