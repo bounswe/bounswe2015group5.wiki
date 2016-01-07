@@ -28,7 +28,6 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 **Precondition:**
   * Guest User has an e-mail address
   * Guest User chooses a username that is not registered before
-  * Guest User is on the log in page
 
 **Dependencies:** -
 
