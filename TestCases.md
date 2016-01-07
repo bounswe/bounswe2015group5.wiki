@@ -21,29 +21,26 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** N/A
+**Test Executed By:** Mehmet Burak Kurutmaz
 
-**Test Execution Date:** N/A
+**Test Execution Date:** 07.01.2016
 
 **Precondition:**
   * Guest User has an e-mail address
   * Guest User chooses a username that is not registered before
   * Guest User is on the log in page
 
-**Dependencies:** N/A
+**Dependencies:** -
 
 **Steps**
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | Guest User goes to login page.  | URL | Login page is shown. | N/A | N/A |   |
-| 2 | Guest User clicks _Register Now_ button | | A registration form is shown containing fields for username, email address, password, and location  | N/A | N/A |  |
-| 3 | Guest User fills in the registration form. | username="cRazYb0i\_93" email="mcyakisikli@hotmail.com" password="123456" location="kasimpasa" | System sends verification email | N/A | N/A |  |
-| 4 | Guest User reads verification mail. Verifies |  | Guest user is now registered and redirected to main page | N/A | N/A |  |
+| 1 | Guest User goes to signup page.  | URL=http://ec2-52-35-108-249.us-west-2.compute.amazonaws.com:8080/XploreProject/#/signup | A registration form is shown containing fields for username, email address, password. | Signup page is shown with username, email address, password fields. | Pass | There is also password verification field |
+| 2 | Guest User fills in the registration form and press submit | username="cRazYb0i" email="mcyakisikli@hotmail.com" password="123456" | System verifies the username, password, and email and redirects to home page | System redirected to home page | Pass | User also logged in |
 
 **Postconditions:**
   * The Guest User is now a Registered User
-
 
 ### Test Case ID: TC2 ###
 
@@ -59,21 +56,21 @@ These are the test cases corresponding to the use cases in the Use Cases page. E
 
 **Test Design Date:** 29.03.2015
 
-**Test Executed By:** N/A
+**Test Executed By:** Mehmet Burak Kurutmaz
 
-**Test Execution Date:** N/A
+**Test Execution Date:** 07.01.2016
 
 **Precondition:**
   * User has already registered successfully
 
-**Dependencies:** N/A
+**Dependencies:** TC1
 
 **Steps**
 
 | **Step** | **Test Steps** | **Test Data** | **Expected Result** | **Actual Result** | **Status (Pass/Fail)** | **Notes** |
 |:---------|:---------------|:--------------|:--------------------|:------------------|:-----------------------|:----------|
-| 1 | User goes to login page.  | URL | Login page is shown containing fields for username, and password. | N/A | N/A |   |
-| 2 | User fills in the login form. | username="cRazYb0i\_93" password="123456" | User is now logged in and redirected to his main page | N/A | N/A |  |
+| 1 | User goes to login page.  | URL=http://ec2-52-35-108-249.us-west-2.compute.amazonaws.com:8080/XploreProject/#/login | Login page is shown containing fields for username, and password. | Login page contains  | N/A |   |
+| 2 | User fills in the login form. | username="cRazYb0i" password="123456" | User is now logged in and redirected to his main page | N/A | N/A |  |
 
 **Postconditions:**
   * The User is authenticated and the system displays a his/her home page.
