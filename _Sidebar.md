@@ -37,6 +37,8 @@
 
 * [Test Cases](TestCases)
 
+* [Test Cases vol.2](Test-Cases-vol.2)
+
 * [(New) Project Plan (Project Libre File)](https://github.com/bounswe/bounswe2015group5/raw/master/XploreV2.pod)
 
 * [RAM (Google Sheets)](https://docs.google.com/spreadsheets/d/1ofm8RRBomgB_wxKT5qXeEejzWAvvk2wuxwGHu2ZJsu4/edit?usp=sharing)
